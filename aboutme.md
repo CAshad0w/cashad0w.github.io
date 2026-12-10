@@ -1,16 +1,11 @@
 ---
 layout: page
 title: About me
-subtitle: Why you'd want to go on a date with me
+permalink: /aboutme/
 ---
 
-My name is Inigo Montoya. I have the following qualities:
+I'm Joel De La Rosa, a defensive cyber operations lead. My work spans security architecture, detection engineering, threat hunting, and incident response. I'm interested in how AI can help analysts investigate alerts while keeping evidence and uncertainty visible.
 
-- I rock a great mustache
-- I'm extremely loyal to my family
+I hold a B.S. in Cybersecurity and Information Assurance from Western Governors University.
 
-What else do you need?
-
-### My story
-
-To be honest, I'm having some trouble remembering right now, so why don't you just watch [my movie](https://en.wikipedia.org/wiki/The_Princess_Bride_%28film%29) and it will answer **all** your questions.
+[GitHub](https://github.com/CAshad0w) · [Public projects]({{ '/projects/' | relative_url }}) · [Writing]({{ '/' | relative_url }}#writing)
